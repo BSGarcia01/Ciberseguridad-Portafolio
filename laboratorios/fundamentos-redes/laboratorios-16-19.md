@@ -383,3 +383,15 @@ Estas prácticas constituyen una base para continuar con el análisis de conexio
 **Próxima práctica:** Laboratorio 20 — Análisis del establecimiento de conexiones TCP mediante SYN, SYN-ACK y ACK.
 
 **Nota:** Prácticas realizadas con fines educativos en un entorno virtual controlado. Los resultados corresponden a observaciones de laboratorio y no representan experiencia laboral profesional en un SOC.
+
+### Evidencia visual — Tráfico TCP/HTTP
+
+La captura muestra una comunicación local sobre la interfaz
+`lo` (`127.0.0.1`), filtrada mediante `tcp.port == 8000`.
+
+Se identificaron el puerto temporal del cliente `53448`,
+el puerto del servidor `8000`, el establecimiento de conexión
+TCP mediante SYN, SYN-ACK y ACK, y el intercambio HTTP
+HEAD / 200 OK.
+
+![Captura de Wireshark — Laboratorio 19](evidencias/laboratorio-19-wireshark-tcp-http.png)
